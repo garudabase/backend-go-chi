@@ -11,16 +11,16 @@ permissions:
 
 jobs:
   go-test-and-build:
-    name: Go 1.24 — Vet, Race Tests & Build
+    name: Go 1.26 — Vet, Race Tests & Build
     runs-on: ubuntu-latest
     steps:
       - name: Checkout code
-        uses: actions/checkout@v4
+        uses: actions/checkout@v7
 
-      - name: Setup Go 1.24
-        uses: actions/setup-go@v5
+      - name: Setup Go 1.26
+        uses: actions/setup-go@v7
         with:
-          go-version: '1.24'
+          go-version: '1.26'
           cache: true
 
       - name: Go vet
