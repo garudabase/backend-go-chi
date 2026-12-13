@@ -1,0 +1,8 @@
+.env
+.env.local
+bin/
+dist/
+var/
+config/jwt/*.pem
+*.log
+coverage.out
